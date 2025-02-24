@@ -14,7 +14,7 @@ EOCutils é uma biblioteca C# que fornece uma interface de linha de comando (CLI
 Para instalar a biblioteca, execute o seguinte comando no terminal:
 
 ```bash
-dotnet add package SQLiteAPI --version 1.0.0
+dotnet add package SQLiteAPI --version (numero da versão)
 ```
 
 ## Uso
